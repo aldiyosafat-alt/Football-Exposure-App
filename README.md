@@ -1,6 +1,6 @@
-# Football Exposure App (Sponsor Valuation App)
+# Football Exposure App
 
-Platform pengukur exposure dan nilai media sponsor di sepak bola Indonesia dari data media sosial publik. Detail produk ada di PRD (draft v0.1, 8 Des 2026).
+Platform pengukur exposure dan nilai media sponsor di sepak bola Indonesia dari data media sosial publik. Detail produk ada di PRD (draft v0.1, 8 Des 2026, nama kerja awal: Sponsor Valuation App).
 
 Status: **build step 1 selesai**: skema database, RLS multi-tenant, dan seed.
 

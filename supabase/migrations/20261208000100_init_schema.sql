@@ -1,5 +1,5 @@
 -- =============================================================================
--- Sponsor Valuation App: skema inti
+-- Football Exposure App: skema inti
 -- Semua tabel ada di schema public (diekspos PostgREST, dijaga RLS).
 -- Helper RLS dan fungsi internal ada di schema private (tidak diekspos API).
 -- =============================================================================
