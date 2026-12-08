@@ -1,0 +1,11 @@
+{
+  "name": "football-exposure-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Sponsor exposure and media value platform for Indonesian football",
+  "scripts": {
+    "db:test": "bash scripts/db-test-local.sh",
+    "db:reset": "npx supabase db reset",
+    "db:test:docker": "npx supabase test db"
+  }
+}

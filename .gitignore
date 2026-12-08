@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Supabase CLI
+supabase/.branches
+supabase/.temp
